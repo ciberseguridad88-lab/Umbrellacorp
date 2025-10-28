@@ -1,0 +1,51 @@
+{
+  "medicamentos": [
+    {
+      "nombre": "RegeneraDerm\u2122",
+      "slogan": "RegeneraDerm\u2122: La evolución en curación de quemaduras. Piel nueva, sin cicatrices, con la ciencia de Umbrella.",
+      "descripcion": "La caja de RegeneraDerm\u2122 es elegante y futurista, predominantemente de color blanco brillante con acentos en azul vibrante y el icónico rojo de Umbrella Corp. El diseño holográfico muestra una mano con una quemadura en proceso de curación. La tipografía es moderna y limpia, con \"RegeneraDerm\u2122\" en efecto tridimensional. Contiene 10 parches estériles de diferentes tamaños.",
+      "caracteristicas": ["Regeneración Celular Avanzada","Adiós a las Cicatrices","Alivio Inmediato","Protección de Amplio Espectro","Tecnología Nanobiológica"],
+      "contenido": "10 parches estériles de diferentes tamaños",
+      "imagen": "../img/regeneraderm.png",
+      "precio": 149.99
+    },
+    {
+      "nombre": "Hed-Shot",
+      "slogan": "Cuando cada pulso cuenta.",
+      "descripcion": "Hed-Shot es la solución avanzada de Umbrella Corp. para el dolor de cabeza. Utilizando nanotecnología patentada, Hed-Shot ataca el origen del dolor a nivel celular, ofreciendo un alivio rápido y eficaz que te permite mantenerte alerta y operativo.",
+      "caracteristicas": ["Alivio rápido y eficaz","Tecnología nanobiológica avanzada","Fácil administración"],
+      "contenido": "1 vial",
+      "imagen": "../img/hedshot.png",
+      "precio": 79.99
+    },
+    {
+      "nombre": "CureVeritas",
+      "slogan": "La Verdadera Cura ha Llegado.",
+      "descripcion": "CureVeritas es una terapia innovadora diseñada para erradicar el cáncer a nivel celular, utilizando tecnología de edición genética avanzada. Estimula el sistema inmunológico y ofrece resultados significativos rápidamente.",
+      "caracteristicas": ["Tecnología de Edición Genética Avanzada","Activación Inmunológica","Resultados Rápidos y Eficaces"],
+      "contenido": "30 cápsulas",
+      "imagen": "../img/cureveritas.png",
+      "precio": 499.99
+    },
+    {
+      "nombre": "Ambrosia",
+      "slogan": "Ambrosia: Tu solución definitiva. Desbloquea tu potencial.",
+      "descripcion": "Ambrosia es un complejo vitamínico y nootrópico diseñado para optimizar las funciones cognitivas, mejorar la resistencia física y prolongar la vitalidad celular. Representa el futuro de la salud y el rendimiento humano.",
+      "caracteristicas": ["Optimización cognitiva","Mejora de resistencia física","Aumento de vitalidad celular"],
+      "contenido": "60 cápsulas",
+      "imagen": "../img/ambrosia.png",
+      "precio": 129.99
+    },
+    {
+      "nombre": "NEUROGEN-Z",
+      "slogan": "Despierta tu potencial.",
+      "descripcion": "NEUROGEN-Z es una avanzada fórmula nootrópica que optimiza las funciones cognitivas, mejora la concentración y potencia la memoria. Actúa a nivel celular para rejuvenecer las conexiones neuronales.",
+      "caracteristicas": ["Mejora del enfoque y la concentración","Aumento de memoria a corto y largo plazo","Reducción de fatiga mental","Potenciación de claridad cognitiva"],
+      "modo_de_empleo": "Tomar una cápsula diaria con un vaso de agua, preferiblemente por la mañana. No exceder la dosis recomendada.",
+      "advertencias": ["Mantener fuera del alcance de los niños","No apto para menores de 18 años","Consultar médico si está embarazada o lactando"],
+      "contenido": "30 cápsulas",
+      "imagen": "../img/neurogen.jpg",
+      "precio": 159.99
+    }
+  ]
+}

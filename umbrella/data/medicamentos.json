@@ -1,0 +1,37 @@
+[
+{
+"id": 1,
+"nombre": "Ambrosia",
+"descripcion": "Suplemento biotecnológico regenerativo que estimula la reparación celular a nivel tisular.",
+"precio": 15990,
+"imagen": "ambrosia.png"
+},
+{
+"id": 2,
+"nombre": "Cure Veritas",
+"descripcion": "Nanofármaco experimental diseñado para restaurar funciones neuronales deterioradas.",
+"precio": 25990,
+"imagen": "cureveritas.png"
+},
+{
+"id": 3,
+"nombre": "Hedshot",
+"descripcion": "Inhibidor de estrés oxidativo cerebral, utilizado en entornos de alta exigencia cognitiva.",
+"precio": 12990,
+"imagen": "hedshot.png"
+},
+{
+"id": 4,
+"nombre": "Neurogen",
+"descripcion": "Compuesto neuroprotector de nueva generación basado en proteínas sintéticas estabilizadas.",
+"precio": 18990,
+"imagen": "neurogen.jpg"
+},
+{
+"id": 5,
+"nombre": "Regeneraderm",
+"descripcion": "Crema celular avanzada que acelera la cicatrización y regeneración cutánea.",
+"precio": 9990,
+"imagen": "regeneraderm.png"
+}
+]

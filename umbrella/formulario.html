@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto - Umbrella BioTech</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Contacto - Umbrella BioTech</h1>
+</header>
+
+<nav>
+  <a href="../index.html">Inicio</a>
+  <a href="#">Proyectos</a>
+  <a href="productos.html">Productos</a>
+  <a href="#">Investigación</a>
+  <a href="formulario.html">Contacto</a>
+</nav>
+
+<main>
+  <h2>Formulario de Contacto</h2>
+  <div class="divider"></div>
+
+  <form id="contactForm" action="https://formspree.io/f/YO_TU_ID" method="POST">
+    <input type="text" name="nombre" placeholder="Nombre" required>
+    <input type="email" name="email" placeholder="Correo electrónico" required>
+    <textarea name="mensaje" placeholder="Mensaje" rows="5" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <p id="respuesta" style="color:green; font-weight:bold; display:none;"></p>
+</main>
+
+<footer>
+  &copy; 2025 Umbrella BioTech Laboratories
+</footer>
+
+<script>
+  const form = document.getElementById('contactForm');
+  const respuesta = document.getElementById('respuesta');
+
+  form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+    const formData = new FormData(form);
+
+    try {
+      const response = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: formData
+      });
+
+      if (response.ok) {
+        respuesta.textContent = "¡Mensaje enviado correctamente!";
+        respuesta.style.display = "block";
+        form.reset();
+      } else {
+        respuesta.textContent = "Hubo un error, intenta nuevamente.";
+        respuesta.style.display = "block";
+      }
+    } catch (error) {
+      respuesta.textContent = "Error de conexión. Intenta más tarde.";
+      respuesta.style.display = "block";
+      console.error(error);
+    }
+  });
+</script>
+
+</body>
+</html>

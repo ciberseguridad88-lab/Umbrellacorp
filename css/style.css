@@ -1,0 +1,192 @@
+/* css/style.css */
+
+/* Estilos generales */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: #111;
+}
+
+/* Header */
+header {
+  background-color: #000;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  letter-spacing: 1px;
+  border-bottom: 4px solid #b30000;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+  text-transform: uppercase;
+}
+
+/* Navegación */
+nav {
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+  border-bottom: 2px solid #b30000;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 15px 25px;
+  display: inline-block;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background-color: #b30000;
+}
+
+/* Main */
+main {
+  max-width: 900px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+main h2 {
+  color: #b30000;
+  text-transform: uppercase;
+  font-size: 1.8em;
+}
+
+main p {
+  line-height: 1.6;
+  font-size: 1.1em;
+  color: #333;
+  margin: 20px 0;
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background-color: #b30000;
+  margin: 20px auto;
+}
+
+/* Footer */
+footer {
+  background-color: #000;
+  color: #999;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+  border-top: 2px solid #b30000;
+}
+
+/* Logo */
+.logo {
+  width: 120px;
+  height: auto;
+  margin: 30px auto;
+  display: block;
+  border: none;
+  box-shadow: none;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Productos */
+#productos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.producto {
+  border: 1px solid #ccc;
+  padding: 15px;
+  width: 300px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.producto img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.producto h3 {
+  color: #b30000;
+  margin: 5px 0;
+}
+
+.producto p {
+  margin: 5px 0;
+}
+
+.producto button {
+  background: #007BFF;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.producto button:hover {
+  background: #0056b3;
+}
+
+/* Icono carrito */
+#icono-carrito {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #b30000;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 18px;
+  z-index: 1000;
+}
+
+#icono-carrito span {
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+/* Carrito */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background: #f2f2f2;
+}
+
+button {
+  background: #007BFF;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+

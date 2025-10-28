@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Umbrella BioTech Laboratories</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>Umbrella BioTech Laboratories</h1>
+</header>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="#">Proyectos</a>
+  <a href="umbrella/productos.html">Productos</a>
+  <a href="#">Investigación</a>
+  <a href="umbrella/formulario.html">Contacto</a>
+</nav>
+
+<main>
+  <img src="img/logo.png" alt="Umbrella Logo" class="logo">
+  <h2>Innovación y Control Biotecnológico</h2>
+  <div class="divider"></div>
+  <p>En Umbrella BioTech Labs desarrollamos soluciones biológicas avanzadas para un futuro más eficiente, seguro y controlado. 
+     Nuestro equipo lidera investigaciones en bioingeniería, farmacología y desarrollo genético con los más altos estándares éticos y de seguridad.</p>
+
+  <p>Desde 1998, somos pioneros en la creación de tecnologías que redefinen los límites de la ciencia moderna. 
+     La perfección no es una meta, es nuestro punto de partida.</p>
+</main>
+
+<!-- Audio de fondo -->
+<audio id="bgMusic" loop muted>
+  <source src="music/music.mp3" type="audio/mpeg">
+  Tu navegador no soporta audio HTML5.
+</audio>
+
+<footer>
+  &copy; 2025 Umbrella BioTech Laboratories — División de Investigación y Desarrollo
+</footer>
+
+<script>
+  const audio = document.getElementById('bgMusic');
+  audio.volume = 0.5; // volumen deseado después
+
+  // Intentar autoplay silencioso al cargar la página
+  window.addEventListener('load', async () => {
+    try {
+      await audio.play();
+      console.log("Autoplay silencioso iniciado.");
+    } catch(err) {
+      console.log("Autoplay silencioso bloqueado.", err);
+    }
+  });
+
+  // Activar sonido real al primer click del usuario
+  document.body.addEventListener('click', async () => {
+    try {
+      audio.muted = false; // quitar silencio
+      await audio.play();
+      console.log("Audio activado tras click del usuario.");
+    } catch(err) {
+      console.log("No se pudo reproducir el audio tras click:", err);
+    }
+  }, { once: true });
+</script>
+
+</body>
+</html>
